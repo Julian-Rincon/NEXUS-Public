@@ -163,6 +163,12 @@ The code is private, so these commands run against the private repository's chec
 
 ---
 
+## Running it
+
+There is nothing to install or run from this repository: the code is private and this showcase only holds documentation, screenshots and diagrams. The commands in [How it's measured](#how-its-measured) run against the private checkout, not against this repository.
+
+---
+
 ## What this project demonstrates
 
 - **Systems design with restraint.** Replacing a large custom system with a small layer on top of solid tools, and being able to explain what the first version taught me.
