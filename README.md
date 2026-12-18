@@ -8,7 +8,7 @@
 
 ![Version](https://img.shields.io/badge/version-v2%20·%20Oct%202026-ff1616?style=for-the-badge&labelColor=050001)
 ![Platform](https://img.shields.io/badge/runs%20on-Phantom%20·%20Fedora%20KDE-ff1616?style=for-the-badge&labelColor=050001)
-![Tests](https://img.shields.io/badge/tests-1%2C963%20NEXUS%20·%2013k%2B%20Phantom-ff1616?style=for-the-badge&labelColor=050001)
+![Tests](https://img.shields.io/badge/tests-2%2C977%20NEXUS-ff1616?style=for-the-badge&labelColor=050001)
 ![Root](https://img.shields.io/badge/root%20access-none-ff1616?style=for-the-badge&labelColor=050001)
 
 <p align="center"><a href="https://julian-rincon.github.io/assets/videos/nexus.mp4"><img src="https://julian-rincon.github.io/assets/videos/nexus.jpg" width="720" alt="▶ Watch the video (~1 min, subtitled)"></a><br><sub>▶ Watch the video (~1 min, subtitled)</sub></p>
@@ -19,7 +19,7 @@
 
 ## In one paragraph
 
-NEXUS is my personal AI assistant. It plans my day, talks with a voice of its own, remembers what matters across every AI agent I use, and watches all my code repositories so a broken test gets fixed, reviewed and merged without me asking. It is not a standalone app: it is a personal layer (~22,000 lines of Python, 1,963 tests) on top of **[Phantom](https://github.com/Julian-Rincon/phantom)**, my multi-agent workbench that runs Claude Code, OpenCode and Hermes side by side. Phantom provides the agents, models, UI and voice. NEXUS provides context, memory and initiative.
+NEXUS is my personal AI assistant. It plans my day, talks with a voice of its own, remembers what matters across every AI agent I use, and watches all my code repositories so a broken test gets fixed, reviewed and merged without me asking. It is not a standalone app: it is a personal layer (~33,000 lines of Python, 2,977 tests) on top of **[Phantom](https://github.com/Julian-Rincon/phantom)**, my multi-agent workbench that runs Claude Code, OpenCode and Hermes side by side. Phantom provides the agents, models, UI and voice. NEXUS provides context, memory and initiative.
 
 <div align="center">
 <img src="assets/v2/nexus-in-phantom.png" alt="NEXUS answering inside its own workspace in Phantom" width="900" />
@@ -135,7 +135,7 @@ v2 applies that lesson. The same goals now take a fraction of the code, run with
 
 | | v1 | v2 |
 |---|---|---|
-| Size | ~47,000 lines | ~22,000 lines + 1,963 tests |
+| Size | ~47,000 lines | ~33,000 lines + 2,977 tests |
 | Model choice | Hand-written 5-provider router | Measured scorecard |
 | Voice | Always-on wake word | Push-to-talk, voice per agent |
 | System tuning | Root helpers, kernel settings | None (native desktop tools) |
@@ -149,16 +149,16 @@ The code is private, so these commands run against the private repository's chec
 
 | Metric | Value | Command (from the private repo root) | Measured |
 |---|---|---|---|
-| Tests | 1,963 passed, 0 failed, 1 skipped (in ~50 s) | `pip install -e ".[dev]" && python -m pytest -q` | 2026-11-23 |
-| Python lines in `src/`, physical | 22,334 (86 files), shown as "~22,000" | `find src -name '*.py' \| xargs cat \| wc -l` | 2026-11-23 |
-| Same, without blank lines | 18,929 | `find src -name '*.py' \| xargs cat \| grep -c -v '^\s*$'` | 2026-11-23 |
-| Same, without blank or comment-only lines | 18,452 | `find src -name '*.py' \| xargs cat \| grep -c -v -E '^\s*(#.*)?$'` | 2026-11-23 |
+| Tests | 2,977 passed, 0 failed, 2 skipped (in ~80 s) | `pip install -e ".[dev]" && python -m pytest -q` | 2026-12-18 |
+| Python lines in `src/`, physical | 32,934 (104 files), shown as "~33,000" | `find src -name '*.py' \| xargs cat \| wc -l` | 2026-12-18 |
+| Same, without blank lines | 28,205 | `find src -name '*.py' \| xargs cat \| grep -c -v '^\s*$'` | 2026-12-18 |
+| Same, without blank or comment-only lines | 27,471 | `find src -name '*.py' \| xargs cat \| grep -c -v -E '^\s*(#.*)?$'` | 2026-12-18 |
 
 **Criteria.**
 
-- A test counts only if it **passes**: 1,963 is the `passed` figure `pytest` prints, not the number collected (1,964). The one skipped test is marked `slow`: it calls a real local model service and only runs when `FORGE_VISION_REAL=1` is set.
+- A test counts only if it **passes**: 2,977 is the `passed` figure `pytest` prints, not the number collected. One skipped test is marked `slow`: it calls a real local model service and only runs when `FORGE_VISION_REAL=1` is set.
 - Lines are counted over `src/` only, which holds the application code. Tests, scripts, deploy files, docs and the legacy data are excluded.
-- The headline "~22,000" is the **physical** count: it includes blank lines and comments. Counting only lines that carry code gives about 18,500. No line counter other than `wc` and `grep` is used, so the numbers are reproducible on any Linux machine.
+- The headline "~33,000" is the **physical** count: it includes blank lines and comments. Counting only lines that carry code gives about 27,500. No line counter other than `wc` and `grep` is used, so the numbers are reproducible on any Linux machine.
 - Figures are tied to a date because both grow with every commit.
 
 ---
