@@ -145,7 +145,7 @@ v2 applies that lesson. The same goals now take a fraction of the code, run with
 
 ## How it's measured
 
-The code is private, so these commands run against the private repository's checkout, not this one. This section documents the method and the criteria so each figure can be checked on a walkthrough or re-run by anyone granted access. Measured on 2026-11-23 (Python 3.14; the project requires 3.12+).
+The code is private, so these commands run against the private repository's checkout, not this one. This section documents the method and the criteria so each figure can be checked on a walkthrough or re-run by anyone granted access. Measured on 2026-12-18 (Python 3.14; the project requires 3.12+).
 
 | Metric | Value | Command (from the private repo root) | Measured |
 |---|---|---|---|
