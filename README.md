@@ -11,7 +11,7 @@
 ![Tests](https://img.shields.io/badge/tests-2%2C977%20NEXUS-ff1616?style=for-the-badge&labelColor=050001)
 ![Root](https://img.shields.io/badge/root%20access-none-ff1616?style=for-the-badge&labelColor=050001)
 
-<p align="center"><a href="https://julian-rincon.github.io/#projects"><img src="https://julian-rincon.github.io/assets/videos/nexus_poster.jpg" width="720" alt="▶ Watch the video (~1 min, narrated in Spanish, English captions)"></a><br><sub>▶ Watch the video (~1 min, narrated in Spanish, English captions)</sub></p>
+<p align="center"><a href="https://julian-rincon.github.io/#projects"><img src="https://julian-rincon.github.io/assets/videos/nexus_poster.jpg" width="720" alt="▶ Watch the video (~1 min, English narration and captions)"></a><br><sub>▶ Watch the video (~1 min, English narration and captions)</sub></p>
 
 </div>
 
